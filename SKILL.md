@@ -1,5 +1,5 @@
 ---
-name: jamaica-football-edit
+name: "jamaica-football-edit"
 description: Edit Jamaican schoolboy football highlights telestrator-style - goal name cards, big player names, filled rings, body highlights, run and ball trails, funny moments, frame-accurate review. Use for any football edit.
 ---
 
@@ -14,6 +14,10 @@ Style source: https://github.com/lemomo-ai/lemo-opuscar (`styles/telestrator/STY
 If Shawon supplies a motion-graphics skill or reference videos, read them first. They override the drawing and animation style here; the rules on accuracy and review still apply.
 
 Take initiative, and tell him early about problems you find (no audio, stutter, browser or private info on screen).
+
+## MOST IMPORTANT LESSON (2026-12-13, said twice): EDIT THE FIRST SHOWING OF EVERY GOAL
+
+The raw clip of a goal must never play clean. Shawon's complaint after the last edit: the first scene of a goal (for example Marks' long shot) played raw and the graphics only appeared in the replays. Before rendering, write for EACH goal a list of the edits on its FIRST showing (build-up included). If a goal's first showing has none, stop and add them. Example for Marks' goal: glow on the player who was fouled/dropped (jersey colour) and the one who challenged him (red), Marks glowing with his name over his head, names on the teammates who passed or took part, the ball traced all the way into the net, a short tag for each action. Replays then add explanations on top; they never replace the live edit. Apply all of rules 26-34 below to the first showing as well as to replays.
 
 ## Read first: how a goal is told (`references/explainers.md`)
 
@@ -43,7 +47,23 @@ Shawon's standing rules, from the most recent feedback:
 23. **Accuracy inputs for takeaways (2026-12-13).** Before building a takeaway, track the ball and every important player (scorer, passer, deflector, keeper, closest defenders) through the real footage. Calibrate pitch scale from visible lines (box, six-yard box, centre circle, goal width 7.32 m) and from where the ball is. From that estimate distance, direction and ball speed (km/h) and mark them EST.
 24. **Scoreboards in every video (2026-12-13).** Opening and closing scoreboards with scorers, minutes and assists in every video, always.
 25. **Use initiative: read the play (2026-12-13).** Spot and tag moments he did not list: a heavy touch (say "takes a heavy touch to get away from the defender" when it works, "heavy touch, bad touch" when the ball is lost), a good first touch, a nutmeg, a miss-kick, a keeper error, a great save, a slip, an offside, a smart run into space. Judge good or bad by the outcome (ball lost = bad). If unsure, say what happened without judging.
+26. **First scenes are edited (2026-12-13).** See the lesson at the top. Self-check per goal before render: first showing has names, jersey-colour glow on every acting player, red on foul/beaten/deflection, ball trace, action tags. A goal whose first showing is raw fails review.
+27. **Names travel across the whole video (2026-12-13).** If a name is heard or read anywhere (a later goal, a replay, a caption), use it on that player in EVERY scene, including the first goal. Do a name pass over the whole video first and build a name sheet (player, team, number, name). Put names over the heads of everyone involved in the build-up (the passer, the assister, the fouled player, the foul-maker, teammates running with the scorer), not only the scorer, and keep them on until the goal is scored. Unsure = "NAME?".
+28. **Traces (2026-12-13).** A player being traced (run, dribble) glows in his jersey colour for as long as he is traced, with his name on. The trace lies on the ground (fixed to the grass), thick (about 22 px or more at 1080p), solid, team colour. The ball trace is a thick line right behind the ball and follows its real path (rule 7).
+29. **Explanations last 3 to 4 seconds (2026-12-13).** Every explanation pause, freeze and takeaway camera angle holds for 3 to 4 seconds so it can be read; never a quick flash. Text is bold, large and detailed: a headline plus one or two lines saying what happened and why it matters, easy to see against the picture. The previous edit paused about 1.5 s; that is too short.
+30. **Takeaway sound (2026-12-13).** This is the one exception to "no added sound": under a takeaway add a quiet music bed, a kick sound at the moment of contact, and a ball-into-the-net sound when the ball goes in (inside a replay takeaway; on a first-showing takeaway that cuts back before the ball enters, place the net sound on the real entry frame). Mute or duck the commentary under the takeaway. Outside takeaways the commentary stays untouched and nothing is added.
+31. **Never state what you did not see (2026-12-13, error to avoid).** The last edit said "keeper goes the wrong way" and drew the shot arrow at the middle of the goal; in reality the ball went bottom right and the keeper dived bottom right. Before any caption or arrow about placement, keeper direction, deflection or who touched the ball, locate the BALL and the KEEPER in every frame from the strike to the goal line, note the corner (for example bottom right, side as seen on screen) and the keeper's dive direction in the event log, and verify with a zoomed contact sheet. Arrows and traces follow the real ball path, never the goal centre by default. If unsure, caption only what is certain.
+32. **Adaptive frame rate and zoom (2026-12-13).** Start analysis at the video's own fps; if the ball, the keeper, a touch or a contact cannot be seen clearly, raise the analysis rate (up to 60 fps) and crop and zoom into that area for that window. Keep stepping up until the detail is certain. Never fill a gap by guessing.
+33. **Assists everywhere (2026-12-13).** When the video pauses on the scorer (goal card), also show the assist ("ASSISTED BY NAME" with the boot icon) when known. In the clip itself, glow and name the player who makes a pass or a beautiful pass, on the first showing and in any replay.
+34. **Maximum edit density (2026-12-13).** Put as many useful edits as the footage supports on every scene: names, glows, traces, tags, pauses, estimates. When in doubt, add the edit and keep it readable (rules 27-29).
 9. Audio: if the source has commentary, keep it as is and add no sound, music or voice unless asked.
+
+## Takeaway position accuracy (2026-12-13, second correction)
+
+In the Marks takeaway the shooter was drawn INSIDE the centre circle, but in the footage he was slightly in front of it (outside, towards the goal he shot at). Small errors like this are what Shawon wants gone. Rules:
+35. **Know where every player really is.** Before building a takeaway, place the shooter, passer, deflector, keeper and the closest defenders from the footage against visible pitch markings (centre circle, halfway line, box edges, six-yard box, penalty spot). Write each position as a note relative to a line ("about 2 m on the goal side of the centre circle, 4 m left of centre"), then convert to pitch metres. Never use remembered or earlier-scene coordinates without re-checking them in this video.
+36. **Review the takeaway against the footage before it is delivered.** Put the real kick frame (and the frames just before and after) beside the takeaway's kick-position view: same shooter position relative to the nearest line, same side of the pitch, same keeper position, same positions for every other player shown, same ball start point, same ball path and landing corner. Fix every mismatch and re-render only the affected part. For every takeaway write a short check list (positions, ball path, landing corner, keeper dive, distance, angle, speed) and tick each item before sending.
+37. **Distance and angle are measured from the checked positions.** Recompute distance, shooting angle and estimated km/h after any position fix; update the labels. Say in the reply which values were measured from pitch lines and which are estimates.
 
 ## 1. Check the source
 
@@ -150,6 +170,7 @@ Keep the project folder, chunk list and event list so a later fix does not start
 - Look at every edited range in the finished file: frame strips about every 0.2 s, full-resolution crops where a ring, tag or trail must touch something.
 - Check: ring on the ball or feet, outline on the right player, name readable and long enough, card clear of faces, score right at that moment, no cursor or browser bits.
 - Fix, re-render only the failing chunks, re-join, look again.
+- Review every takeaway as its own step (rule 36): compare its kick-position view, every player's placement against the pitch lines, the ball path, the landing corner and the keeper's dive with the real frames, and fix before delivering.
 - Report anything still uncertain.
 
 ## 7. Deliver
