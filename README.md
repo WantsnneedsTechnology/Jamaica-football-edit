@@ -1,4 +1,4 @@
-# Jamaica Football Edit
+# Jamaica Football Edit | Shawon Aiken
 
 **A Claude skill that turns schoolboy football highlights into a TV-style analysis edit: names, glows, ball traces, explanation pauses and 3D takeaways.**
 
@@ -13,11 +13,15 @@ Built for Jamaican schoolboy football (ISSA Manning Cup, DaCosta Cup and similar
 | Feature | What you see | Why |
 |---|---|---|
 | **Player glow** | A soft aura in the player's own shirt colour (green kit = green, navy = blue). Red marks a foul, mistake or deflection. | Shows who is making the play, and only while he acts. No circles, so the picture stays clean. |
-| **Name tags** | Big, outlined tag above the head, held 3 s or more. | Viewers can follow the story of a goal. Names are never invented. |
+| **Name tags** | Plain bold white capitals with a small light-blue pointer above the head, no boxes or layers, held 3 s or more. | Viewers can follow the story of a goal. Names are never invented. |
 | **Ball trace** | A thick, solid line in the team colour drawn right behind the ball. | Shows the path of a shot or pass. It stops when the camera loses the ball. |
 | **Explanation pauses** | The video freezes 3 to 4 s with a bold caption ("Placed low to the bottom right"). | Explains what happened without talking over the commentary. |
 | **3D takeaways** | The game pauses and cuts to a Blender-rendered pitch with the key players, distance, shot angle and estimated speed. | Gives the TV "how far, how hard" view. |
 | **Scoreboards** | Opening and closing boards with scorers, minutes and assists. | Sets up and sums up the match. |
+
+## Scorer spotlight
+
+When the scorer is known, one dark-green circle with a thick dark ring follows him with a gentle zoom inside it while the rest of the video plays normally. It appears just before he gets the ball and disappears the instant he kicks it.
 
 ## Example: how a goal is edited
 
